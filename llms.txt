@@ -1,0 +1,36 @@
+# Aperto
+
+> Demo project: Aperto, a fictional online booking platform. Calendar, reminders, deposits and a booking widget for salons, clinics and tutors.
+
+## About
+
+Fictional online booking platform for salons, clinics and tutors, built as a portfolio demo.
+
+## Services and prices
+
+- Solo plan: For one person who takes bookings alone. Up to 1 person and 150 bookings a month. — 19 USD
+- Studio plan: For salons and small practices with a team. Up to 8 people and 1,200 bookings a month. — 49 USD
+- Clinic plan: For clinics with several rooms or locations. Up to 25 people and 3,000 bookings a month. — 99 USD
+
+## Contact
+
+- Email: hello@aperto.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/aperto/): Aperto: online booking for salons, clinics and tutors
+- [About and contact | Aperto](https://souwerop-lab.github.io/aperto/about.html)
+- [Calendar | Aperto](https://souwerop-lab.github.io/aperto/calendar.html)
+- [Booking software for clinics | Aperto](https://souwerop-lab.github.io/aperto/clinics.html)
+- [Book a demo | Aperto](https://souwerop-lab.github.io/aperto/demo.html)
+- [FAQ | Aperto](https://souwerop-lab.github.io/aperto/faq.html)
+- [Features | Aperto](https://souwerop-lab.github.io/aperto/features.html)
+- [Integrations | Aperto](https://souwerop-lab.github.io/aperto/integrations.html)
+- [Payments | Aperto](https://souwerop-lab.github.io/aperto/payments.html)
+- [Pricing | Aperto](https://souwerop-lab.github.io/aperto/pricing.html)
+- [Privacy policy | Aperto](https://souwerop-lab.github.io/aperto/privacy.html)
+- [Reminders | Aperto](https://souwerop-lab.github.io/aperto/reminders.html)
+- [Booking software for salons and studios | Aperto](https://souwerop-lab.github.io/aperto/salons.html)
+- [Terms of service | Aperto](https://souwerop-lab.github.io/aperto/terms.html)
+- [Booking software for tutors and coaches | Aperto](https://souwerop-lab.github.io/aperto/tutors.html)
+- [Booking widget | Aperto](https://souwerop-lab.github.io/aperto/widget.html)
